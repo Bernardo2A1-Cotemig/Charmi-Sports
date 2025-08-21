@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Charmi Sports</title>
+</head>
+<body>
+<main class="telalogin">
+        <form>
+            <h1>Login</h1>
+
+            <div class="inputlogin">
+                <input placeholder="Usuário" type="email">
+                <img src="mail.png">
+            </div>
+
+            <div class="inputlogin">
+                <input placeholder="Senha" type="password">
+                <img src="padlock.png">
+            </div>
+
+            <div class="lembrarsenha">
+                <label for="">
+                <input type="checkbox">
+                Lembrar Senha
+                </label>
+                <a href="#">Esqueci a senha</a>
+            </div>
+
+            <button class="login"><b>Login</b></button>
+
+
+
+
+            <div class="linkderegistro">
+                <p>Não tem uma conta? <a href="cadastro.html">Cadastre-se</a></p>
+            </div>
+        </form>
+    </main>
+    <script>
+        $(document).ready(function() {
+            $(".login").click(function(event) {
+                event.preventDefault(); 
+                window.location.href = "index.html";
+            });
+        });
+    </script>
+</body>

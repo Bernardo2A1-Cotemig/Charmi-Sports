@@ -1,0 +1,50 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.bolaproduto {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.produto-img img {
+  width: 250px;
+}
+
+.info {
+  text-align: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #b3d10c;
+}
+
+.logo span {
+  color: blue;
+  font-size: 16px;
+}
+
+.descricao {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.preco {
+  font-size: 28px;
+  color: #00cc00;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.botao {
+  width: 150px; /* ajuste o tamanho conforme necessário */
+  margin-top: 10px;
+}
